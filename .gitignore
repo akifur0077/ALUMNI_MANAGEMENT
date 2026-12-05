@@ -1,0 +1,24 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Environment / local secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded runtime files (keep folder + .htaccess + seeded demo image)
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/alumni_1_75dad7d3661775a4.jpg
+
+# Dependencies (not used, but safe)
+vendor/
+node_modules/
